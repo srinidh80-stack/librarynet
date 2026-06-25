@@ -11,10 +11,26 @@ LibraryNet is a Java console project for a DSA-based intelligent digital library
 - `librarynet.dp`: DP concepts, memoization, tabulation, 0/1 knapsack, LCS, LIS, matrix chain multiplication, edit distance, DP coin change, greedy vs DP decision making
 - `librarynet.model` and `librarynet.data`: LibraryNet books, members, and demo academic-library dataset
 
+## Database Configuration
+
+This application connects to a PostgreSQL database. By default, it expects:
+- **Database Name**: `librarynet`
+- **Host**: `localhost:5432`
+- **User**: `postgres`
+- **Password**: `root`
+
+### Environment Variables
+
+You can customize the database connection by setting the following environment variables:
+- `DB_URL` (default: `jdbc:postgresql://localhost:5432/librarynet`)
+- `DB_USER` (default: `postgres`)
+- `DB_PASSWORD` (default: `root`)
+
 ## Run In Eclipse
 
 1. Open Eclipse.
 2. Choose `File > Import > Existing Projects into Workspace`.
-3. Select `C:\Users\kamal\eclipse-workspace`.
+3. Select `C:\Users\kamal\eclipse-workspace` (or the folder where you cloned this repository).
 4. Choose `LibraryNet`.
-5. Run `librarynet.LibraryNetApp`.
+5. Ensure PostgreSQL is running and the database `librarynet` exists.
+6. Run `librarynet.LibraryNetApp`.
