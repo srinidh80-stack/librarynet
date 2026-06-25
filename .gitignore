@@ -1,0 +1,16 @@
+# Eclipse project files
+.classpath
+.project
+.settings/
+
+# Compiled Java class files
+bin/
+*.class
+
+# Log files
+*.log
+library_logs.csv
+
+# OS generated files
+.DS_Store
+Thumbs.db

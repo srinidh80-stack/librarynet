@@ -1,0 +1,20 @@
+# LibraryNet
+
+LibraryNet is a Java console project for a DSA-based intelligent digital library and knowledge retrieval system.
+
+## Implemented DSA Modules
+
+- `librarynet.trees`: BST operations, traversals, complexity, AVL rotations, AVL insertion/deletion, BST vs AVL comparison, B-Tree, B+ Tree, segment tree, lazy propagation, Fenwick tree, tree comparison
+- `librarynet.graph`: graph representations, BFS, DFS, connected components, union-find, Kruskal MST, Prim MST, Dijkstra, Bellman-Ford, Floyd-Warshall, topological sort, strongly connected components
+- `librarynet.sorting`: divide and conquer, merge sort, quick sort, heap sort, counting sort, radix sort, sorting performance summary
+- `librarynet.greedy`: greedy strategy, activity selection, fractional knapsack, Huffman coding, greedy coin change
+- `librarynet.dp`: DP concepts, memoization, tabulation, 0/1 knapsack, LCS, LIS, matrix chain multiplication, edit distance, DP coin change, greedy vs DP decision making
+- `librarynet.model` and `librarynet.data`: LibraryNet books, members, and demo academic-library dataset
+
+## Run In Eclipse
+
+1. Open Eclipse.
+2. Choose `File > Import > Existing Projects into Workspace`.
+3. Select `C:\Users\kamal\eclipse-workspace`.
+4. Choose `LibraryNet`.
+5. Run `librarynet.LibraryNetApp`.
